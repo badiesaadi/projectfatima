@@ -1,0 +1,71 @@
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:407: UserWarning: Glyph 128308 (\N{LARGE RED CIRCLE}) missing from current font.
+  plt.tight_layout()
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:407: UserWarning: Glyph 128678 (\N{VERTICAL TRAFFIC LIGHT}) missing from current font.
+  plt.tight_layout()
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:408: UserWarning: Glyph 128308 (\N{LARGE RED CIRCLE}) missing from current font.
+  plt.savefig(filename, dpi=120, bbox_inches='tight')
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:408: UserWarning: Glyph 128678 (\N{VERTICAL TRAFFIC LIGHT}) missing from current font.
+  plt.savefig(filename, dpi=120, bbox_inches='tight')
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:418: UserWarning: Glyph 128308 (\N{LARGE RED CIRCLE}) missing from current font.
+  plt.savefig(final_frame, dpi=120, bbox_inches='tight')
+/Users/Kwach/Downloads/CEG3001/Deep Learning/traffic_realistic.py:418: UserWarning: Glyph 128678 (\N{VERTICAL TRAFFIC LIGHT}) missing from current font.
+  plt.savefig(final_frame, dpi=120, bbox_inches='tight')
+
+================================================================================
+🚦 REALISTIC TRAFFIC MANAGEMENT SYSTEM 🚦
+================================================================================
+
+    FEATURES:
+    ✓ Unlimited cars spawn continuously at intervals
+    ✓ All cars move at SAME CONSISTENT SPEED
+    ✓ New vehicle arrives every 12 simulation steps per direction
+    ✓ Cars queue realistically at stop lines (not 4-car limit)
+    ✓ One car passes through junction at a time
+    ✓ Vehicles maintain safe distance
+    ✓ Realistic traffic light phases
+    ✓ Traffic management based on light control
+    ✓ Real waiting times tracked
+    
+    WATCH:
+    • GREEN cars = Currently moving at constant speed
+    • RED cars = Stopped at junction waiting
+    • Cars approach from all 4 directions continuously
+    • Queue formation at stop lines grows/shrinks naturally
+    • Smooth one-by-one passage through junction
+    • As traffic increases, queues build up automatically
+    
+    TRAFFIC CONTROL CYCLE:
+    • Green Phase (40 steps): One direction moves continuously
+    • Red Phase (40 steps): Direction stops, other direction gets green
+    • Continuous realistic traffic with automatic queue management
+    
+================================================================================
+
+
+📊 CAPTURING TRAFFIC PHASES (4-way rotation):
+
+   Step   0 - Phase: NORTH  GREEN | Vehicles N: 1 S: 1 E: 1 W: 1 | Passed: 0
+   ✓ Saved: traffic_frames/phase_000_NORTH.png
+   Step  35 - Phase: SOUTH  GREEN | Vehicles N: 3 S: 3 E: 3 W: 3 | Passed: 0
+   ✓ Saved: traffic_frames/phase_035_SOUTH.png
+   Step  70 - Phase: EAST   GREEN | Vehicles N: 6 S: 6 E: 6 W: 6 | Passed: 0
+   ✓ Saved: traffic_frames/phase_070_EAST.png
+   Step 105 - Phase: WEST   GREEN | Vehicles N: 9 S: 9 E: 9 W: 9 | Passed: 0
+   ✓ Saved: traffic_frames/phase_105_WEST.png
+   Step 140 - Phase: NORTH  GREEN | Vehicles N:12 S:12 E:12 W:12 | Passed: 0
+   ✓ Saved: traffic_frames/phase_140_NORTH.png
+   Step 175 - Phase: SOUTH  GREEN | Vehicles N:15 S:15 E:15 W:15 | Passed: 0
+   ✓ Saved: traffic_frames/phase_175_SOUTH.png
+   Step 210 - Phase: EAST   GREEN | Vehicles N:18 S:18 E:18 W:18 | Passed: 0
+   ✓ Saved: traffic_frames/phase_210_EAST.png
+   Step 245 - Phase: WEST   GREEN | Vehicles N:21 S:21 E:21 W:21 | Passed: 0
+   ✓ Saved: traffic_frames/phase_245_WEST.png
+   Step 279 - Phase: WEST   GREEN | Vehicles N:24 S:24 E:24 W:24 | Passed: 0
+   ✓ Saved: traffic_frames/phase_279_WEST.png
+
+✅ Completed 280-step simulation (two full 4-phase cycles)
+📈 Total vehicles passed: 0
+⏱️  Total wait time accumulated: 6816 steps
+📊 Average wait time per vehicle: 71.0
+✓ Final state saved to: traffic_frames/final_state.png
+

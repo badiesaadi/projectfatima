@@ -1,0 +1,41 @@
+
+======================================================================
+TRAFFIC MANAGEMENT SYSTEM - BASELINE CONTROL TEST
+======================================================================
+Mode: MOCK
+Episodes: 5
+----------------------------------------------------------------------
+
+Episode 1/5
+  Step 10: Reward=0.0, Queue=123
+  Step 20: Reward=0.0, Queue=94
+  Step 30: Reward=0.0, Queue=91
+  ✓ Episode complete: Total Reward=-414.7, Avg Queue=108.8
+
+Episode 2/5
+  ✓ Episode complete: Total Reward=0.0, Avg Queue=62.0
+
+Episode 3/5
+  ✓ Episode complete: Total Reward=0.0, Avg Queue=113.0
+
+Episode 4/5
+  ✓ Episode complete: Total Reward=0.0, Avg Queue=71.0
+
+Episode 5/5
+  ✓ Episode complete: Total Reward=0.0, Avg Queue=127.0
+
+----------------------------------------------------------------------
+SUMMARY
+----------------------------------------------------------------------
+Mean Total Reward: -82.94
+Mean Avg Queue: 96.37
+Std Reward: 165.88
+Std Queue: 25.28
+
+📊 Generating plots...
+✓ Plot saved: baseline_test_results.png
+
+======================================================================
+✅ TEST COMPLETED SUCCESSFULLY
+======================================================================
+
